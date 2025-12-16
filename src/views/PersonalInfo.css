@@ -1,0 +1,5 @@
+.placeholder-strong::placeholder {
+  font-weight: 500;                 /* same as font-bold */
+  color: hsl(231, 11%, 63%);        /* your placeholder color */
+  opacity: 1;                       /* remove fade */
+}
